@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>高認これだけはテスト｜英語・数学・国語・情報・歴史総合【無料・即採点】｜江原予備校</title>
+<meta name="description" content="高卒認定試験（高認）の過去問類題を無料でオンライン演習。英語・数学・国語・情報・歴史総合の5科目を基礎10問＋実戦10問で確認。江原予備校の合格ノウハウを詰め込んだ無料テスト。">
+<meta name="keywords" content="高認 過去問,高卒認定 練習問題,高認 無料テスト,高認 数学,高認 英語,高認 国語,高認 情報,高認 歴史総合,高卒認定試験 対策">
+<meta property="og:title" content="高認これだけはテスト｜英・数・国・情報・歴史総合【無料・即採点】">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="江原予備校">
+<link rel="canonical" href="https://kouninbegin.com/blog/kounin-test/">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#29b6f6;--blue-dark:#0288d1;--blue-light:#e1f5fe;--orange:#ff8f00;--orange-light:#fff8e1;--green:#26a69a;--dark:#01579b;--gray:#f0faff;--text:#37474f;--muted:#78909c;--white:#fff;--red:#e53935;--red-light:#ffebee;}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:"Noto Sans JP",sans-serif;color:var(--text);background:#f0f6ff;line-height:1.8;font-size:15px}
+/* ナビ */
+nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,0.97);border-bottom:1px solid #b3e5fc;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;backdrop-filter:blur(8px);box-shadow:0 2px 12px rgba(2,136,209,0.08)}
+.nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.nav-logo-mark{width:36px;height:36px;background:linear-gradient(135deg,var(--blue-dark),var(--blue));border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:900;color:#fff}
+.nav-logo-text{font-size:14px;font-weight:700;color:var(--dark);line-height:1.3}
+.nav-logo-sub{font-size:10px;color:var(--blue-dark);font-weight:700}
+.nav-cta{background:linear-gradient(135deg,var(--orange),#ffca28);color:#fff;font-size:13px;font-weight:700;padding:9px 20px;border-radius:50px;text-decoration:none;white-space:nowrap;box-shadow:0 3px 12px rgba(255,143,0,0.3)}
+/* ページヘッダー */
+.page-header{background:linear-gradient(135deg,#0288d1 0%,#29b6f6 60%,#81d4fa 100%);color:#fff;padding:56px 20px 44px;text-align:center;overflow:hidden}
+.page-header-inner{max-width:760px;margin:0 auto}
+.page-badge{display:inline-block;background:rgba(255,255,255,0.2);border:1px solid rgba(255,255,255,0.4);color:#fff;padding:5px 16px;border-radius:50px;font-size:12px;font-weight:700;margin-bottom:16px}
+.page-title{font-size:clamp(24px,5vw,40px);font-weight:900;line-height:1.35;margin-bottom:12px}
+.page-subtitle{font-size:15px;color:rgba(255,255,255,0.92);line-height:1.7;margin-bottom:20px}
+.header-stats{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.hs{background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);border-radius:10px;padding:10px 20px;text-align:center}
+.hs-num{font-size:22px;font-weight:900}
+.hs-label{font-size:11px;color:rgba(255,255,255,0.85);font-weight:700}
+/* メイン */
+.main{max-width:900px;margin:0 auto;padding:36px 20px 80px}
+/* 総合スコア */
+.total-bar{background:var(--white);border-radius:14px;border:2px solid var(--blue-light);padding:20px 24px;margin-bottom:32px;box-shadow:0 4px 16px rgba(2,136,209,0.07)}
+.tb-title{font-size:13px;font-weight:700;color:var(--dark);margin-bottom:12px}
+.tb-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:12px}
+.tb-card{background:var(--gray);border-radius:8px;padding:10px;text-align:center}
+.tb-label{font-size:11px;color:var(--muted);font-weight:700;margin-bottom:2px}
+.tb-val{font-size:20px;font-weight:900;color:var(--dark)}
+.tb-val.c{color:var(--green)}.tb-val.w{color:var(--red)}
+.tb-bar-wrap{background:#e1f5fe;border-radius:6px;height:8px;overflow:hidden}
+.tb-bar-fill{height:8px;background:linear-gradient(90deg,var(--blue-dark),var(--blue));border-radius:6px;transition:width 0.5s}
+/* 科目パネル */
+.panels{display:flex;flex-direction:column;gap:24px}
+.panel{background:var(--white);border-radius:20px;overflow:hidden;box-shadow:0 6px 24px rgba(2,136,209,0.09);border:1.5px solid #d0e8f8}
+/* パネルヘッダー（アコーディオン） */
+.ph{padding:18px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;cursor:pointer;user-select:none}
+.ph.en{background:linear-gradient(135deg,#0288d1,#29b6f6)}
+.ph.ma{background:linear-gradient(135deg,#00796b,#26a69a)}
+.ph.ja{background:linear-gradient(135deg,#6a1b9a,#ab47bc)}
+.ph.in{background:linear-gradient(135deg,#e65100,#ff8f00)}
+.ph.hi{background:linear-gradient(135deg,#558b2f,#8bc34a)}
+.ph-left{display:flex;align-items:center;gap:14px}
+.ph-icon{width:46px;height:46px;background:rgba(255,255,255,0.2);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}
+.ph-name{font-size:19px;font-weight:900;color:#fff}
+.ph-sub{font-size:11px;color:rgba(255,255,255,0.85);font-weight:700;margin-top:2px}
+.ph-right{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.ph-prog-wrap{text-align:right}
+.ph-prog-txt{font-size:11px;color:rgba(255,255,255,0.9);font-weight:700;margin-bottom:3px}
+.ph-prog-bar-wrap{width:100px;height:5px;background:rgba(255,255,255,0.25);border-radius:3px;overflow:hidden}
+.ph-prog-bar{height:5px;background:#fff;border-radius:3px;transition:width 0.4s}
+.ph-arrow{font-size:20px;color:rgba(255,255,255,0.8);font-weight:700;transition:transform 0.3s;display:inline-block}
+.ph-arrow.open{transform:rotate(180deg)}
+.ph-open-label{background:rgba(255,255,255,0.2);border:1.5px solid rgba(255,255,255,0.45);color:#fff;font-size:12px;font-weight:700;padding:5px 14px;border-radius:50px;pointer-events:none}
+/* パネルボディ */
+.pb{display:none;border-top:1.5px solid #e1f5fe}
+.pb.open{display:block}
+/* レベルタブ */
+.ltabs{display:flex;border-bottom:2px solid #e1f5fe;background:#f8fbff}
+.ltab{flex:1;padding:12px 8px;font-size:14px;font-weight:700;text-align:center;cursor:pointer;border:none;background:transparent;color:var(--muted);transition:all 0.2s;position:relative;font-family:"Noto Sans JP",sans-serif}
+.ltab.active{color:var(--blue-dark);background:var(--white)}
+.ltab.active::after{content:"";position:absolute;bottom:-2px;left:0;right:0;height:2px;background:var(--blue-dark)}
+/* 問題ブロック */
+.qa{padding:20px 20px 4px}
+.qb{background:#fff;border-radius:12px;border:1.5px solid #e1f5fe;padding:18px 20px;margin-bottom:14px}
+.qb.ok{border-left:4px solid var(--green);background:#f8fffb}
+.qb.ng{border-left:4px solid var(--red);background:#fff8f8}
+.qb-top{display:flex;align-items:center;gap:8px;margin-bottom:9px}
+.qn{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:900;color:#fff;flex-shrink:0}
+.qn.en{background:linear-gradient(135deg,#0288d1,#29b6f6)}
+.qn.ma{background:linear-gradient(135deg,#00796b,#26a69a)}
+.qn.ja{background:linear-gradient(135deg,#6a1b9a,#ab47bc)}
+.qn.in{background:linear-gradient(135deg,#e65100,#ff8f00)}
+.qn.hi{background:linear-gradient(135deg,#558b2f,#8bc34a)}
+.qb-meta{font-size:11px;color:var(--muted);font-weight:700}
+.qb-ri{margin-left:auto;font-size:17px}
+.qt{font-size:14px;color:var(--text);line-height:1.9;margin-bottom:10px}
+.qf{background:var(--gray);border-left:4px solid var(--blue-dark);padding:9px 14px;border-radius:0 8px 8px 0;font-size:14px;color:var(--dark);font-weight:700;margin-bottom:10px;display:inline-block}
+.qcode{font-family:monospace;background:#f3f4f6;border:1px solid #dee2e6;border-radius:6px;padding:9px 12px;font-size:13px;color:#333;margin-bottom:10px;line-height:1.6;white-space:pre-wrap;display:block}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+@media(max-width:480px){.opts{grid-template-columns:1fr}}
+.opt{padding:9px 12px;border:1.5px solid #b3e5fc;border-radius:9px;font-size:13px;cursor:pointer;background:#fff;color:var(--text);transition:all 0.15s;text-align:left;line-height:1.5;font-family:"Noto Sans JP",sans-serif}
+.opt:hover:not(.dis){background:var(--blue-light);border-color:var(--blue-dark);color:var(--dark)}
+.opt.ok-ans{background:#e8f5e9;border-color:#2e7d32;color:#1b5e20;font-weight:700}
+.opt.ng-ans{background:var(--red-light);border-color:var(--red);color:var(--red)}
+.opt.show-ok{background:#e8f5e9;border-color:#2e7d32;color:#1b5e20;font-weight:700}
+.opt.dis{cursor:default}
+.exp{margin-top:10px;padding:10px 14px;background:var(--orange-light);border-left:4px solid var(--orange);border-radius:0 8px 8px 0;font-size:13px;color:#4e342e;line-height:1.7;display:none}
+.exp.show{display:block}
+.exp strong{color:#bf360c}
+/* 結果ボックス */
+.lr{background:linear-gradient(135deg,var(--dark),var(--blue-dark));border-radius:14px;padding:26px 20px;margin:4px 20px 20px;text-align:center;color:#fff;display:none}
+.lr.show{display:block}
+.lr-g{display:inline-block;padding:5px 20px;border-radius:50px;font-size:15px;font-weight:900;margin-bottom:8px}
+.lr-g.S{background:#f9a825;color:#4e342e}.lr-g.A{background:#66bb6a;color:#1b5e20}
+.lr-g.B{background:#29b6f6;color:#01579b}.lr-g.C{background:#ef9a9a;color:#b71c1c}
+.lr-score{font-size:50px;font-weight:900;line-height:1}
+.lr-total{font-size:15px;opacity:0.9;margin-bottom:5px}
+.lr-msg{font-size:13px;color:rgba(255,255,255,0.9);margin:8px 0 18px;line-height:1.7}
+.lr-btns{display:flex;gap:9px;justify-content:center;flex-wrap:wrap}
+.lr-btn{padding:10px 22px;border-radius:50px;font-size:13px;font-weight:700;cursor:pointer;border:none;font-family:"Noto Sans JP",sans-serif}
+.lr-btn-retry{background:rgba(255,255,255,0.2);border:2px solid rgba(255,255,255,0.5);color:#fff}
+.lr-btn-next{background:linear-gradient(135deg,var(--orange),#ffca28);color:#fff}
+/* CTA */
+.cta{background:linear-gradient(135deg,var(--dark),var(--blue-dark));color:#fff;padding:32px 24px;border-radius:18px;margin-top:36px;text-align:center}
+.cta h3{font-size:19px;font-weight:900;margin-bottom:10px}
+.cta p{font-size:14px;color:rgba(255,255,255,0.9);margin-bottom:18px;line-height:1.8}
+.cta-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.cta-main{display:inline-block;background:linear-gradient(135deg,var(--orange),#ffca28);color:#fff;padding:13px 28px;border-radius:50px;font-weight:700;font-size:14px;text-decoration:none;box-shadow:0 4px 16px rgba(255,143,0,0.4)}
+.cta-line{display:inline-block;background:#06c755;color:#fff;padding:13px 24px;border-radius:50px;font-weight:700;font-size:14px;text-decoration:none}
+.cta-note{font-size:12px;color:rgba(255,255,255,0.65);margin-top:12px}
+/* カウントダウン */
+.countdown-wrap{margin-bottom:28px}
+.cd-section-label{font-size:13px;font-weight:700;color:var(--dark);margin-bottom:12px;padding-left:4px}
+.cd-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.cd-card{border-radius:16px;padding:18px 20px;text-align:center;position:relative;overflow:hidden}
+.cd-1{background:linear-gradient(135deg,#0288d1,#29b6f6);color:#fff}
+.cd-2{background:linear-gradient(135deg,#e65100,#ff8f00);color:#fff}
+.cd-round{display:inline-block;background:rgba(255,255,255,0.22);border:1.5px solid rgba(255,255,255,0.45);color:#fff;font-size:12px;font-weight:900;padding:4px 14px;border-radius:50px;margin-bottom:10px}
+.cd-label{font-size:11px;font-weight:700;color:rgba(255,255,255,0.85);margin-bottom:4px}
+.cd-days{display:flex;align-items:baseline;justify-content:center;gap:4px;margin-bottom:6px}
+.cd-num{font-size:52px;font-weight:900;line-height:1;color:#fff}
+.cd-unit{font-size:18px;font-weight:700;color:rgba(255,255,255,0.9)}
+.cd-date{font-size:12px;color:#fff;font-weight:700;margin-bottom:8px}
+.cd-info{font-size:11px;color:rgba(255,255,255,0.88);line-height:1.8;text-align:left;background:rgba(0,0,0,0.12);border-radius:8px;padding:8px 12px;margin-top:4px}
+.cd-apply{margin-top:10px;font-size:12px;font-weight:700;line-height:1.6}
+.cd-apply.accepting{background:#fff176;color:#e65100;border-radius:8px;padding:7px 10px}
+.cd-apply.upcoming{background:rgba(255,255,255,0.18);color:#fff;border-radius:8px;padding:7px 10px}
+.cd-apply.closed{background:rgba(0,0,0,0.15);color:rgba(255,255,255,0.7);border-radius:8px;padding:7px 10px;font-size:11px}
+.cd-message{background:linear-gradient(135deg,#fff8e1,#fffde7);border:2px solid #f9a825;border-radius:14px;padding:14px 18px;display:flex;align-items:flex-start;gap:12px;font-size:14px;color:#4e342e;line-height:1.75}
+.cd-msg-icon{font-size:22px;flex-shrink:0;margin-top:1px}
+.cd-message strong{color:#e65100}
+@media(max-width:520px){.cd-cards{grid-template-columns:1fr}.cd-num{font-size:44px}}
+;color:rgba(255,255,255,0.85);padding:44px 20px 28px;margin-top:60px}
+.fi{max-width:760px;margin:0 auto;text-align:center}
+.ft{font-size:18px;font-weight:900;color:#fff;margin-bottom:10px}
+.fp{font-size:13px;line-height:1.8;margin-bottom:18px}
+.fl{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-bottom:24px;font-size:13px}
+.fl a{color:rgba(255,255,255,0.8);text-decoration:none}
+.fc{font-size:11px;color:rgba(255,255,255,0.4);padding-top:18px;border-top:1px solid rgba(255,255,255,0.1)}
+@media(max-width:600px){.tb-grid{grid-template-columns:repeat(2,1fr)}.ph{padding:14px 16px}.ph-name{font-size:16px}.qa{padding:14px 12px 4px}.qb{padding:14px 12px}.ph-prog-bar-wrap{width:70px}}
+</style>
+</head>
+<body>
+<nav>
+  <a href="https://kouninbegin.com/" class="nav-logo">
+    <div class="nav-logo-mark">江</div>
+    <div class="nav-logo-text"><p class="nav-logo-sub">高卒認定試験 通信講座</p><p>江原予備校</p></div>
+  </a>
+  <a href="https://kouninbegin.com/#demo-trial" class="nav-cta">&#x1F3AE; 7日間デモ版を無料体験</a>
+</nav>
+<div class="page-header">
+  <div class="page-header-inner">
+    <div class="page-badge">&#x1F4DD; 無料オンラインテスト</div>
+    <h1 class="page-title">高認これだけはテスト</h1>
+    <p class="page-subtitle">英語・数学・国語・情報・歴史総合の5科目<br>各科目「基礎10問 &#x2192; 実戦10問」でステップアップ</p>
+    <div class="header-stats">
+      <div class="hs"><div class="hs-num">5科目</div><div class="hs-label">全科目対応</div></div>
+      <div class="hs"><div class="hs-num">100問</div><div class="hs-label">過去問類題収録</div></div>
+      <div class="hs"><div class="hs-num">即採点</div><div class="hs-label">解説付き</div></div>
+    </div>
+  </div>
+</div>
+<div class="main">
+<!-- カウントダウン＋告知バナー -->
+
+
+<!-- 総合スコア -->
+<div class="total-bar">
+  <div class="tb-title">&#x1F4CA; 全体の進捗・成績</div>
+  <div class="tb-grid">
+    <div class="tb-card"><div class="tb-label">解答済み</div><div class="tb-val" id="ts-a">0</div></div>
+    <div class="tb-card"><div class="tb-label">正解数</div><div class="tb-val c" id="ts-c">0</div></div>
+    <div class="tb-card"><div class="tb-label">不正解</div><div class="tb-val w" id="ts-w">0</div></div>
+    <div class="tb-card"><div class="tb-label">正解率</div><div class="tb-val" id="ts-r">&#x2015;</div></div>
+  </div>
+  <div class="tb-bar-wrap"><div class="tb-bar-fill" id="ts-bar" style="width:0%"></div></div>
+</div>
+<!-- 科目パネル群 -->
+<div class="panels">
+  <div class="panel" id="panel-english">
+    <div class="ph en" onclick="togglePanel('english')">
+      <div class="ph-left">
+        <div class="ph-icon">&#x1F1EC;&#x1F1E7; 英語</div>
+        <div><div class="ph-name">英語</div><div class="ph-sub">基礎10問 ＋ 実戦10問</div></div>
+      </div>
+      <div class="ph-right">
+        <div class="ph-prog-wrap">
+          <div class="ph-prog-txt" id="pp-english">0 / 20問</div>
+          <div class="ph-prog-bar-wrap"><div class="ph-prog-bar" id="pb-english" style="width:0%"></div></div>
+        </div>
+        <div class="ph-open-label" id="pol-english">開く</div>
+        <div class="ph-arrow" id="pa-english">&#x25BC;</div>
+      </div>
+    </div>
+    <div class="pb" id="pb-body-english">
+      <div class="ltabs">
+        <button class="ltab active" id="lt-english-basic" onclick="switchLevel('english','basic')">&#x1F331; 基礎（10問）</button>
+        <button class="ltab" id="lt-english-exam" onclick="switchLevel('english','exam')">&#x1F525; 実戦（10問）</button>
+      </div>
+      <div class="qa" id="qa-english"></div>
+      <div class="lr" id="lr-english">
+        <div class="lr-g" id="lrg-english">&#x2015;</div>
+        <div class="lr-score" id="lrs-english">0</div>
+        <div class="lr-total" id="lrt-english">/ 10問</div>
+        <div class="lr-msg" id="lrm-english"></div>
+        <div class="lr-btns">
+          <button class="lr-btn lr-btn-retry" onclick="retryLevel('english')">もう一度</button>
+          <button class="lr-btn lr-btn-next" onclick="goNextLevel('english')">次のレベルへ &#x2192;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="panel" id="panel-math">
+    <div class="ph ma" onclick="togglePanel('math')">
+      <div class="ph-left">
+        <div class="ph-icon">&#x1F4D0; 数学</div>
+        <div><div class="ph-name">数学</div><div class="ph-sub">基礎10問 ＋ 実戦10問</div></div>
+      </div>
+      <div class="ph-right">
+        <div class="ph-prog-wrap">
+          <div class="ph-prog-txt" id="pp-math">0 / 20問</div>
+          <div class="ph-prog-bar-wrap"><div class="ph-prog-bar" id="pb-math" style="width:0%"></div></div>
+        </div>
+        <div class="ph-open-label" id="pol-math">開く</div>
+        <div class="ph-arrow" id="pa-math">&#x25BC;</div>
+      </div>
+    </div>
+    <div class="pb" id="pb-body-math">
+      <div class="ltabs">
+        <button class="ltab active" id="lt-math-basic" onclick="switchLevel('math','basic')">&#x1F331; 基礎（10問）</button>
+        <button class="ltab" id="lt-math-exam" onclick="switchLevel('math','exam')">&#x1F525; 実戦（10問）</button>
+      </div>
+      <div class="qa" id="qa-math"></div>
+      <div class="lr" id="lr-math">
+        <div class="lr-g" id="lrg-math">&#x2015;</div>
+        <div class="lr-score" id="lrs-math">0</div>
+        <div class="lr-total" id="lrt-math">/ 10問</div>
+        <div class="lr-msg" id="lrm-math"></div>
+        <div class="lr-btns">
+          <button class="lr-btn lr-btn-retry" onclick="retryLevel('math')">もう一度</button>
+          <button class="lr-btn lr-btn-next" onclick="goNextLevel('math')">次のレベルへ &#x2192;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="panel" id="panel-japanese">
+    <div class="ph ja" onclick="togglePanel('japanese')">
+      <div class="ph-left">
+        <div class="ph-icon">&#x1F4D6; 国語</div>
+        <div><div class="ph-name">国語</div><div class="ph-sub">基礎10問 ＋ 実戦10問</div></div>
+      </div>
+      <div class="ph-right">
+        <div class="ph-prog-wrap">
+          <div class="ph-prog-txt" id="pp-japanese">0 / 20問</div>
+          <div class="ph-prog-bar-wrap"><div class="ph-prog-bar" id="pb-japanese" style="width:0%"></div></div>
+        </div>
+        <div class="ph-open-label" id="pol-japanese">開く</div>
+        <div class="ph-arrow" id="pa-japanese">&#x25BC;</div>
+      </div>
+    </div>
+    <div class="pb" id="pb-body-japanese">
+      <div class="ltabs">
+        <button class="ltab active" id="lt-japanese-basic" onclick="switchLevel('japanese','basic')">&#x1F331; 基礎（10問）</button>
+        <button class="ltab" id="lt-japanese-exam" onclick="switchLevel('japanese','exam')">&#x1F525; 実戦（10問）</button>
+      </div>
+      <div class="qa" id="qa-japanese"></div>
+      <div class="lr" id="lr-japanese">
+        <div class="lr-g" id="lrg-japanese">&#x2015;</div>
+        <div class="lr-score" id="lrs-japanese">0</div>
+        <div class="lr-total" id="lrt-japanese">/ 10問</div>
+        <div class="lr-msg" id="lrm-japanese"></div>
+        <div class="lr-btns">
+          <button class="lr-btn lr-btn-retry" onclick="retryLevel('japanese')">もう一度</button>
+          <button class="lr-btn lr-btn-next" onclick="goNextLevel('japanese')">次のレベルへ &#x2192;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="panel" id="panel-info">
+    <div class="ph in" onclick="togglePanel('info')">
+      <div class="ph-left">
+        <div class="ph-icon">&#x1F4BB; 情報</div>
+        <div><div class="ph-name">情報</div><div class="ph-sub">基礎10問 ＋ 実戦10問　&#x203B;2026年新必修</div></div>
+      </div>
+      <div class="ph-right">
+        <div class="ph-prog-wrap">
+          <div class="ph-prog-txt" id="pp-info">0 / 20問</div>
+          <div class="ph-prog-bar-wrap"><div class="ph-prog-bar" id="pb-info" style="width:0%"></div></div>
+        </div>
+        <div class="ph-open-label" id="pol-info">開く</div>
+        <div class="ph-arrow" id="pa-info">&#x25BC;</div>
+      </div>
+    </div>
+    <div class="pb" id="pb-body-info">
+      <div class="ltabs">
+        <button class="ltab active" id="lt-info-basic" onclick="switchLevel('info','basic')">&#x1F331; 基礎（10問）</button>
+        <button class="ltab" id="lt-info-exam" onclick="switchLevel('info','exam')">&#x1F525; 実戦（10問）</button>
+      </div>
+      <div class="qa" id="qa-info"></div>
+      <div class="lr" id="lr-info">
+        <div class="lr-g" id="lrg-info">&#x2015;</div>
+        <div class="lr-score" id="lrs-info">0</div>
+        <div class="lr-total" id="lrt-info">/ 10問</div>
+        <div class="lr-msg" id="lrm-info"></div>
+        <div class="lr-btns">
+          <button class="lr-btn lr-btn-retry" onclick="retryLevel('info')">もう一度</button>
+          <button class="lr-btn lr-btn-next" onclick="goNextLevel('info')">次のレベルへ &#x2192;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="panel" id="panel-history">
+    <div class="ph hi" onclick="togglePanel('history')">
+      <div class="ph-left">
+        <div class="ph-icon">&#x1F30D; 歴史総合</div>
+        <div><div class="ph-name">歴史総合</div><div class="ph-sub">基礎10問 ＋ 実戦10問</div></div>
+      </div>
+      <div class="ph-right">
+        <div class="ph-prog-wrap">
+          <div class="ph-prog-txt" id="pp-history">0 / 20問</div>
+          <div class="ph-prog-bar-wrap"><div class="ph-prog-bar" id="pb-history" style="width:0%"></div></div>
+        </div>
+        <div class="ph-open-label" id="pol-history">開く</div>
+        <div class="ph-arrow" id="pa-history">&#x25BC;</div>
+      </div>
+    </div>
+    <div class="pb" id="pb-body-history">
+      <div class="ltabs">
+        <button class="ltab active" id="lt-history-basic" onclick="switchLevel('history','basic')">&#x1F331; 基礎（10問）</button>
+        <button class="ltab" id="lt-history-exam" onclick="switchLevel('history','exam')">&#x1F525; 実戦（10問）</button>
+      </div>
+      <div class="qa" id="qa-history"></div>
+      <div class="lr" id="lr-history">
+        <div class="lr-g" id="lrg-history">&#x2015;</div>
+        <div class="lr-score" id="lrs-history">0</div>
+        <div class="lr-total" id="lrt-history">/ 10問</div>
+        <div class="lr-msg" id="lrm-history"></div>
+        <div class="lr-btns">
+          <button class="lr-btn lr-btn-retry" onclick="retryLevel('history')">もう一度</button>
+          <button class="lr-btn lr-btn-next" onclick="goNextLevel('history')">次のレベルへ &#x2192;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- /.panels -->
+<div class="cta">
+  <h3>&#x1F4DA; 苦手が分かったら、通信講座で集中対策！</h3>
+  <p>江原予備校の通信講座「GAMBA」は月額4,980円〜。<br>このテストで弱点を把握したら、講座で徹底的に克服しましょう。<br>まずは7日間の無料デモ体験からどうぞ。</p>
+  <div class="cta-btns">
+    <a href="https://kouninbegin.com/#demo-trial" class="cta-main">&#x1F3AE; 7日間無料デモ体験を試す &#x2192;</a>
+    <a href="https://line.me/R/ti/p/@735itfta" class="cta-line">&#x1F4AC; LINEで相談する &#x2192;</a>
+  </div>
+  <p class="cta-note">&#x203B; 無料体験中の勧誘はありません　&#x203B; 20数年の実績・合格率90%以上</p>
+</div>
+</div><!-- /.main -->
+<footer>
+  <div class="fi">
+    <div class="ft">江原予備校</div>
+    <p class="fp">熊本で20数年、合格率90%以上の高卒認定試験 通信講座<br>「もう一度、学び直したい」その気持ちを形にします</p>
+    <div class="fl">
+      <a href="https://kouninbegin.com/">トップへ</a>
+      <a href="https://kouninbegin.com/blog/">ブログ一覧</a>
+      <a href="https://kouninbegin.com/#demo-trial">7日間無料デモ</a>
+      <a href="https://line.me/R/ti/p/@735itfta">LINE相談</a>
+    </div>
+    <p class="fc">&copy; 2026 江原予備校 All Rights Reserved.<br>〒862-0950 熊本市中央区水前寺3-1-3 / TEL: 096-382-6761</p>
+  </div>
+</footer>
+<script>
+const QUESTIONS = {
+  english: {
+    basic: [
+      { text:"空欄に入る最も適切な語を選びなさい。\n「I ___ a student.」", options:["am","is","are","be"], answer:0, exp:"I（私）の後ろの be動詞は <strong>am</strong>。is は he/she/it、are は you/we/they に使う。" },
+      { text:"次の日本語を英語にしたとき正しいものを選びなさい。\n「私は毎朝コーヒーを飲みます。」", options:["I drink coffee every morning.","I drinks coffee every morning.","I drank coffee every morning.","I am drink coffee every morning."], answer:0, exp:"主語が I のとき、動詞は原形のまま <strong>drink</strong>。三単現の s は he/she/it のとき。" },
+      { text:"下線部の意味に最も近い語を選びなさい。\n「She is very <u>happy</u> today.」", options:["glad","sad","angry","tired"], answer:0, exp:"happy（幸せ）≒ <strong>glad</strong>（うれしい）。感情を表す重要語彙。" },
+      { text:"次の文の空欄に入る前置詞を選びなさい。\n「My birthday is ___ March.」", options:["in","on","at","by"], answer:0, exp:"月・年・季節の前は <strong>in</strong>。日付は on（on March 5）、時刻は at（at 3:00）。" },
+      { text:"空欄に入る疑問詞を選びなさい。\n「___ is your name?」", options:["What","Who","Where","When"], answer:0, exp:"名前をたずねるときは <strong>What</strong>。Who は人、Where は場所、When は時間。" },
+      { text:"次の文の時制として正しいものを選びなさい。\n「She studied English yesterday.」", options:["過去形","現在形","未来形","現在完了形"], answer:0, exp:"<strong>studied</strong> は study の過去形。yesterday（昨日）という過去の時を表す語がキー。" },
+      { text:"下線部の発音が他と異なるものを選びなさい。", options:["<u>a</u>pple","<u>a</u>ge","<u>a</u>nimal","<u>a</u>ct"], answer:1, exp:"age の <strong>a</strong> は「エイ」と読む（長母音）。他の apple・animal・act は「ア」と読む（短母音）。" },
+      { text:"空欄に入る適切な語句を選びなさい。\n「I want ___ go to the library.」", options:["to","for","of","at"], answer:0, exp:"want <strong>to</strong> do は「〜したい」。to不定詞の形。" },
+      { text:"次の英文の意味として正しいものを選びなさい。\n「Please open the window.」", options:["窓を開けてください。","窓を閉めてください。","窓を見てください。","窓はどこですか。"], answer:0, exp:"Please + 動詞の原形 = 「〜してください」。open = 開ける。命令文の基本形。" },
+      { text:"( )内の語を正しい形に変えなさい。\n「He ( play ) soccer every day.」", options:["plays","play","played","playing"], answer:0, exp:"主語が He（三人称単数）で現在の習慣 → <strong>plays</strong>（三単現の s を付ける）。" }
+    ],
+    exam: [
+      { text:"空欄に入る最も適切な語句を選びなさい。\n「She ___ in Tokyo since 2010.」", options:["has lived","lived","is living","was living"], answer:0, exp:"<strong>since ＋時点</strong> → 現在完了形（has lived）。「2010年からずっと住んでいる」という継続を表す。" },
+      { text:"下線部の語句に最も意味の近いものを選びなさい。\n「The doctor advised the patient to <u>take a rest</u>.」", options:["relax","work harder","eat more","walk faster"], answer:0, exp:"take a rest = 休む → <strong>relax</strong>（リラックスする）が最も近い。医療・健康系語彙は頻出。" },
+      { text:"正しい英文を選びなさい。", options:["The book which I bought was interesting.","The book who I bought was interesting.","The book that I bought it was interesting.","The book whom I bought was interesting."], answer:0, exp:"モノを先行詞にする関係代名詞は <strong>which または that</strong>。who は人、that の後に代名詞 it を置かない。" },
+      { text:"次の会話の空欄に最も適する文を選びなさい。\nA: \"Would you like some coffee?\"\nB: \"___\"", options:["Yes, please.","Yes, I would like.","No, I don't want.","I am fine, thank you not."], answer:0, exp:"Would you like...? への自然な返答は <strong>Yes, please.</strong> / No, thank you. 日常会話の定型表現。" },
+      { text:"次の英文を正しく書き換えたものを選びなさい。\n「This is a camera. Tom uses it.」（関係代名詞を使って1文に）", options:["This is a camera that Tom uses.","This is a camera who Tom uses.","This is a camera which Tom used it.","This is a camera Tom used who."], answer:0, exp:"先行詞が物（camera）→ <strong>that / which</strong>。that Tom uses で正解。it は不要。" },
+      { text:"次の長文を読み、内容に合うものを選びなさい。\n「In Japan, many young people use smartphones to study. They download apps to learn English, math, and other subjects. This method is popular because it is convenient and cheap.」", options:["スマートフォンは安くて便利なため学習に人気がある。","日本では高齢者が勉強のためにスマートフォンを使う。","スマートフォンでは英語しか学べない。","スマートフォンは高額なため普及していない。"], answer:0, exp:"<strong>convenient and cheap</strong>（便利で安い）が popular の理由。読解は根拠を本文から探す習慣をつけよう。" },
+      { text:"空欄に入る最も適切な語を選びなさい。\n「If it ___ tomorrow, I will stay home.」", options:["rains","will rain","rained","rain"], answer:0, exp:"<strong>if 節（条件）の中は現在形</strong>。「もし明日雨が降れば」→ If it rains。これは高認頻出の if 構文。" },
+      { text:"次の文の誤りを含む箇所を選びなさい。\n「She (A)don't (B)like (C)playing (D)tennis.」", options:["A","B","C","D"], answer:0, exp:"She（三人称単数）の否定は <strong>doesn't</strong>。don't は I / you / they に使う。" },
+      { text:"空欄に入る接続詞を選びなさい。\n「I was tired, ___ I went to bed early.」", options:["so","but","because","if"], answer:0, exp:"「疲れていた、<strong>だから</strong>早く寝た」→ <strong>so</strong>（結果）。because は理由（...because I was tired）。" },
+      { text:"次の英文の主語を答えなさい。\n「Playing the piano is her hobby.」", options:["Playing the piano","the piano","her","hobby"], answer:0, exp:"動名詞（Playing the piano）が主語になっている。<strong>〜すること</strong>が主語になる動名詞構文は頻出。" }
+    ]
+  },
+  math: {
+    basic: [
+      { text:"次の計算をしなさい。", formula:"(-3) + (-5) = ?", options:["-8","8","-2","2"], answer:0, exp:"負の数の足し算：(-3)+(-5) = <strong>-8</strong>。符号は同じ負のまま、絶対値を足す。" },
+      { text:"次の計算をしなさい。", formula:"(-4) × (-3) = ?", options:["12","-12","7","-7"], answer:0, exp:"負×負 = <strong>正</strong>。(-4)×(-3) = <strong>12</strong>。" },
+      { text:"次の式を簡単にしなさい。", formula:"3x + 2x = ?", options:["5x","6x","5x²","x"], answer:0, exp:"文字が同じ項はまとめられる。3x + 2x = <strong>5x</strong>。" },
+      { text:"次の式を展開しなさい。", formula:"(x + 2)(x + 3) = ?", options:["x² + 5x + 6","x² + 6x + 5","x² + 5x + 5","x² + 6x + 6"], answer:0, exp:"(x+a)(x+b) = x² + (a+b)x + ab。a=2, b=3 → x² + <strong>5</strong>x + <strong>6</strong>。" },
+      { text:"次の式を因数分解しなさい。", formula:"x² - 4 = ?", options:["(x+2)(x-2)","(x-4)(x+1)","(x-2)²","(x+4)(x-1)"], answer:0, exp:"<strong>平方差の公式</strong>：a²-b² = (a+b)(a-b)。x²-4 = x²-2² = <strong>(x+2)(x-2)</strong>。" },
+      { text:"次の一次方程式を解きなさい。", formula:"2x + 4 = 10", options:["x = 3","x = 7","x = 5","x = 2"], answer:0, exp:"2x = 10 - 4 = 6 → x = 6 ÷ 2 = <strong>3</strong>。等式の性質を使って x を求める。" },
+      { text:"√の計算をしなさい。", formula:"√12 = ?", options:["2√3","3√2","√12（変化なし）","4√3"], answer:0, exp:"√12 = √(4×3) = <strong>2√3</strong>。根号内の完全平方数を外に出す。" },
+      { text:"次の値を求めなさい。", formula:"sin 30° = ?", options:["1/2","√2/2","√3/2","1"], answer:0, exp:"三角比の基本値：<strong>sin30° = 1/2</strong>。sin45° = √2/2、sin60° = √3/2 も必須。" },
+      { text:"次の比例式を解きなさい。", formula:"2 : 3 = x : 9", options:["x = 6","x = 4","x = 5","x = 18"], answer:0, exp:"外項の積 = 内項の積：2×9 = 3×x → 3x = 18 → <strong>x = 6</strong>。" },
+      { text:"次の連立方程式を解きなさい。\nx + y = 5\nx − y = 1", options:["x=3, y=2","x=2, y=3","x=4, y=1","x=1, y=4"], answer:0, exp:"足し合わせると 2x=6 → x=3。代入して 3+y=5 → <strong>y=2</strong>。加減法の基本。" }
+    ],
+    exam: [
+      { text:"二次方程式を解きなさい。", formula:"x² - 5x + 6 = 0", options:["x = 2, 3","x = 1, 6","x = -2, -3","x = -1, -6"], answer:0, exp:"因数分解：(x-2)(x-3)=0 → <strong>x=2 または x=3</strong>。因数分解できる二次方程式は必ずマスター。" },
+      { text:"y = 2x² - 4x + 1 の頂点の座標を求めなさい。", options:["(1, -1)","(-1, 7)","(2, 1)","(0, 1)"], answer:0, exp:"平方完成：y = 2(x-1)² - 1 → 頂点 <strong>(1, -1)</strong>。平方完成は高認数学の最重要技術。" },
+      { text:"不等式を解きなさい。", formula:"3x - 6 > 0", options:["x > 2","x < 2","x > -2","x < -2"], answer:0, exp:"3x > 6 → <strong>x > 2</strong>。不等号の向きに注意（÷正の数では変わらない）。" },
+      { text:"右の三角形で tan A の値を求めなさい。（直角三角形、対辺=3、底辺=4、斜辺=5）", options:["3/4","4/3","3/5","4/5"], answer:0, exp:"tan A = 対辺 ÷ 底辺 = <strong>3/4</strong>。sin = 対/斜、cos = 底/斜、tan = 対/底 を確認。" },
+      { text:"次の2次不等式を解きなさい。", formula:"x² - 3x - 4 < 0", options:["-1 < x < 4","x < -1 または x > 4","-4 < x < 1","x < -4 または x > 1"], answer:0, exp:"(x+1)(x-4)<0 → <strong>-1 < x < 4</strong>。放物線が x 軸より下（<0）の範囲を求める。" },
+      { text:"データ 2, 4, 6, 8, 10 の平均値と中央値を求めなさい。", options:["平均6、中央値6","平均5、中央値6","平均6、中央値5","平均5、中央値5"], answer:0, exp:"平均 = (2+4+6+8+10)/5 = 30/5 = <strong>6</strong>。中央値（3番目）= <strong>6</strong>。データの分析は頻出。" },
+      { text:"等差数列の一般項を求めなさい。\n初項 3、公差 4 のとき、第 n 項 aₙ は？", options:["aₙ = 4n - 1","aₙ = 4n + 3","aₙ = 3n + 4","aₙ = 3n - 4"], answer:0, exp:"aₙ = a₁ + (n-1)d = 3 + (n-1)×4 = 3 + 4n - 4 = <strong>4n - 1</strong>。等差数列の公式を覚えよう。" },
+      { text:"関数 y = -2x + 5 のグラフの傾きと y 切片を求めなさい。", options:["傾き -2、y切片 5","傾き 2、y切片 5","傾き -2、y切片 -5","傾き 5、y切片 -2"], answer:0, exp:"y = mx + b の形。m = 傾き = <strong>-2</strong>、b = y切片 = <strong>5</strong>。一次関数の基本。" },
+      { text:"円の面積の公式を使って答えなさい。\n半径 r = 3 のとき、円の面積は？", options:["9π","6π","3π","12π"], answer:0, exp:"S = πr² = π×3² = <strong>9π</strong>。公式は S=πr²、円周 C=2πr。" },
+      { text:"次のデータの標準偏差として正しい考え方を選びなさい。\nデータ：2, 4, 6（平均は4）", options:["各データと平均との差の二乗を平均した値の正の平方根","全データの合計を個数で割った値","最大値と最小値の差","データを小さい順に並べた中央の値"], answer:0, exp:"標準偏差の定義：<strong>分散（偏差の二乗平均）の正の平方根</strong>。データのばらつき具合を表す指標。" }
+    ]
+  },
+  japanese: {
+    basic: [
+      { text:"次の下線部の漢字の読みを選びなさい。\n「彼は困難な状況を乗り越えた。」（<u>困難</u>）", options:["こんなん","こんにゃく","こんだん","こんらん"], answer:0, exp:"<strong>困難（こんなん）</strong>。漢字の読みは毎回5〜6問出題される最重要分野。" },
+      { text:"次の漢字の書き取りとして正しいものを選びなさい。\n「きょうかしょ（教科書）」", options:["教科書","恐科書","教果書","橋科書"], answer:0, exp:"<strong>教科書</strong>。「教（おしえる）・科（えだ・科目）・書（かく）」の組み合わせ。" },
+      { text:"「一石二鳥」の意味として正しいものを選びなさい。", options:["一つの行動で二つの利益を得ること","二つの問題が一つの原因から生じること","一人が二役を担うこと","二人で一つの仕事をすること"], answer:0, exp:"<strong>一石二鳥</strong> = 1つのことで2つの利益。類義語「一挙両得」も覚えよう。" },
+      { text:"「美しい」の品詞として正しいものを選びなさい。", options:["形容詞","形容動詞","副詞","名詞"], answer:0, exp:"「〜い」で終わるのは<strong>形容詞</strong>（例：美しい、赤い）。「〜だ」で終わるのは形容動詞（例：静かだ）。" },
+      { text:"次の文の主語を選びなさい。\n「きれいな花が咲いた。」", options:["花が","きれいな","咲いた","きれいな花が"], answer:0, exp:"主語は「〜が」「〜は」の形。「<strong>花が</strong>」が主語、「咲いた」が述語。修飾語は主語に含まれない。" },
+      { text:"次の敬語の種類として正しいものを選びなさい。\n「先生がいらっしゃいます。」", options:["尊敬語","謙譲語","丁寧語","美化語"], answer:0, exp:"「いらっしゃる」は相手（先生）の動作を高めた<strong>尊敬語</strong>。「まいる・おる」は謙譲語、「です・ます」は丁寧語。" },
+      { text:"古語「ありがたし」の現代語訳として正しいものを選びなさい。", options:["めったにない・珍しい","ありがとうの意","あることが難しい","存在しにくい"], answer:0, exp:"古語「ありがたし」＝<strong>めったにない・珍しい・貴重だ</strong>。現代語の「ありがとう」の語源。重要古語必須。" },
+      { text:"助動詞「ない」の意味として正しいものを選びなさい。\n「彼は来ない。」", options:["打ち消し（否定）","過去","推量","使役"], answer:0, exp:"「ない」は<strong>打ち消し（否定）</strong>の助動詞。「た」は過去、「だろう」は推量、「せる・させる」は使役。" },
+      { text:"「彼は本を読んでいる。」の現在進行形と同じ構造の文を選びなさい。", options:["彼女は歌を歌っている。","彼は昨日本を読んだ。","本が読まれる。","本を読め。"], answer:0, exp:"「〜している」が現在進行形の構造。「<strong>歌っている</strong>」が同じ形。" },
+      { text:"次の文章の要旨をつかむ上で最も重要な考え方を選びなさい。", options:["筆者が繰り返し述べている主張を探す","一番長い段落の内容をまとめる","最初の一文だけを読む","難しい語句を全て調べる"], answer:0, exp:"要旨把握のコツ：<strong>筆者が繰り返し強調している内容</strong>が主張。「つまり」「したがって」などの接続詞も手がかりに。" }
+    ],
+    exam: [
+      { text:"次の古文を現代語訳しなさい。\n「いとをかし」", options:["たいへん趣深い・すばらしい","非常に悲しい","少しおかしい","あまり面白くない"], answer:0, exp:"<strong>いと＝たいへん・非常に</strong>、<strong>をかし＝趣がある・すばらしい</strong>。枕草子の有名表現。対義語「あはれ」も重要。" },
+      { text:"「春はあけぼの」で始まる作品と作者を選びなさい。", options:["枕草子・清少納言","源氏物語・紫式部","徒然草・兼好法師","古今和歌集・紀貫之"], answer:0, exp:"<strong>枕草子（まくらのそうし）</strong>の冒頭。作者は<strong>清少納言</strong>（平安時代）。随筆文学の代表作。" },
+      { text:"次の漢文の書き下し文として正しいものを選びなさい。\n「学而時習之」", options:["学びて時に之を習う","学びて時習之","時に学びて之を","之を時習して学ぶ"], answer:0, exp:"論語の冒頭。<strong>学びて時に之（これ）を習う</strong>。「而」は接続（〜て）、「之」は代名詞（これ）。" },
+      { text:"「接続語」の役割として正しいものを選びなさい。", options:["前後の文をつなぎ関係を示す","文末に置かれ語調を整える","主語を修飾する","述語を強調する"], answer:0, exp:"接続語（接続詞）の役割は<strong>前後の文・段落の論理的関係（逆接・順接・説明など）を示す</strong>こと。文脈把握に不可欠。" },
+      { text:"次の詩の表現技法として正しいものを選びなさい。\n「春は夕暮れ。夕日のさして山の端いと近うなりたるに」", options:["対句・省略","擬人法・直喩","倒置・反復","誇張・体言止め"], answer:0, exp:"「春は〜、夏は〜」と並べる<strong>対句</strong>、「夕暮れ（体言）。」で終わる<strong>体言止め</strong>も含む。古文・現代文ともに表現技法は頻出。" },
+      { text:"評論文を読む上で「逆接の接続詞の後に筆者の主張がくることが多い」理由として正しいものを選びなさい。", options:["一般論に対して筆者独自の見解を示すため","接続詞の後は必ず重要だから","逆接の後は必ず結論になるから","文章が短くなるから"], answer:0, exp:"<strong>「しかし・だが・ところが」の後</strong>は、一般的な考えを否定して筆者の主張を示す。評論読解の最重要テクニック。" },
+      { text:"「山田先生がおっしゃいました。」の下線部「おっしゃいました」の敬語の種類を答えなさい。", options:["尊敬語","謙譲語","丁寧語","尊敬語+謙譲語"], answer:0, exp:"<strong>おっしゃる</strong>（言うの尊敬語）。「申す・申し上げる」は謙譲語。「ました」は丁寧語だが文全体の主な敬語は尊敬語。" },
+      { text:"次の漢字の部首名として正しいものを選びなさい。\n「語」の部首", options:["言（ごんべん）","口（くちへん）","吾（ご）","五（ご）"], answer:0, exp:"「語」の部首は左側の「言」→ <strong>ごんべん</strong>。言葉・話に関係する漢字に多い（話・読・詩など）。" },
+      { text:"文学史として正しい組み合わせを選びなさい。", options:["夏目漱石 ― 吾輩は猫である","芥川龍之介 ― 雪国","川端康成 ― 羅生門","太宰治 ― 伊豆の踊子"], answer:0, exp:"<strong>夏目漱石「吾輩は猫である」</strong>が正解。芥川龍之介は「羅生門」、川端康成は「雪国」、太宰治は「人間失格」。" },
+      { text:"和歌の音数として正しいものを選びなさい。\n「五・七・五・七・七」は何という詩型か。", options:["短歌","俳句","長歌","連歌"], answer:0, exp:"<strong>短歌（たんか）</strong>は五・七・五・七・七の31音。俳句は五・七・五の17音。百人一首はすべて短歌。" }
+    ]
+  },
+  info: {
+    basic: [
+      { text:"「情報」科目の説明として正しいものを選びなさい。", options:["2026年度から高認の新必修科目","選択科目の一つである","2020年から必修だった","理科の一部として扱われる"], answer:0, exp:"<strong>2026年度（令和8年度）から高認の新必修科目</strong>として追加された。高校「情報Ⅰ」に準拠した内容。" },
+      { text:"インターネットで情報を検索するためのソフトウェアを何というか。", options:["ブラウザ（Webブラウザ）","メーラー","OS","ワープロ"], answer:0, exp:"<strong>ブラウザ（Webブラウザ）</strong>はHTMLを読んでWebページを表示するソフト。例：Chrome、Firefox、Edge。" },
+      { text:"電子メールのアドレス「taro@example.com」で「@」より前の部分を何というか。", options:["ユーザー名（アカウント名）","ドメイン名","プロトコル","ポート番号"], answer:0, exp:"メールアドレスは「<strong>ユーザー名</strong> @ ドメイン名」の構造。@より後の example.com がドメイン名。" },
+      { text:"著作権について正しいものを選びなさい。", options:["インターネット上の画像も著作権で保護されている","著作権は作者が死亡した瞬間に消滅する","フリーと書いてあれば何でも使用できる","スクリーンショットは常に自由に使える"], answer:0, exp:"<strong>著作権はインターネット上の作品にも適用</strong>される。作者の死後70年まで保護が続く（著作権法）。" },
+      { text:"パスワードの設定として最も安全なものを選びなさい。", options:["大文字・小文字・数字・記号を混在させた12文字以上","自分の誕生日8桁","名前をそのまま使った6文字","password という文字列"], answer:0, exp:"<strong>長く・複雑なパスワード</strong>が安全。誕生日・名前・password は不正アクセスされやすい最も危険な例。" },
+      { text:"コンピュータのOSとして正しいものを選びなさい。", options:["Windows・macOS・Android","Word・Excel・PowerPoint","Chrome・Firefox・Edge","Python・Java・C言語"], answer:0, exp:"<strong>OS（オペレーティングシステム）</strong>はコンピュータ全体を管理するソフトウェア。Windows・macOS・Androidなどが代表例。" },
+      { text:"「フィッシング詐欺」の説明として正しいものを選びなさい。", options:["偽サイトや偽メールでID・パスワードを騙し取る詐欺","魚釣りゲームを悪用した詐欺","コンピュータに侵入するウイルスの一種","メールの添付ファイルで感染するマルウェア"], answer:0, exp:"<strong>フィッシング詐欺</strong>（phishing）：偽の銀行サイト等に誘導し個人情報を騙し取る。メールのリンクに注意。" },
+      { text:"2進数「1010」を10進数に変換すると？", options:["10","8","12","14"], answer:0, exp:"1×2³ + 0×2² + 1×2¹ + 0×2⁰ = 8 + 0 + 2 + 0 = <strong>10</strong>。2進法はコンピュータの基本。" },
+      { text:"「プロトコル」の説明として正しいものを選びなさい。", options:["コンピュータ間の通信規約","コンピュータの部品の名前","ファイルの保存形式","プログラムの実行方法"], answer:0, exp:"<strong>プロトコル</strong>はコンピュータがデータをやり取りするための取り決め（規約）。HTTP・HTTPS・FTPなどが代表例。" },
+      { text:"「個人情報」の取り扱いで正しいものを選びなさい。", options:["名前・住所・電話番号などは個人情報に該当する","学校名だけでは個人情報にならない","SNSに顔写真を投稿しても個人情報の問題はない","生年月日は個人情報に含まれない"], answer:0, exp:"<strong>名前・住所・電話番号・顔写真・生年月日</strong>はすべて個人情報（個人情報保護法）。組み合わせで特定できるものも対象。" }
+    ],
+    exam: [
+      { text:"次のHTMLタグの説明として正しいものを選びなさい。\n「&lt;h1&gt;タイトル&lt;/h1&gt;」", options:["最も大きい見出しを表示する","段落を表示する","リンクを作成する","画像を表示する"], answer:0, exp:"<strong>&lt;h1&gt;</strong>はHeading（見出し）の1番目で最も大きい見出し。&lt;h1&gt;〜&lt;h6&gt;まであり数字が大きいほど小さい見出し。" },
+      { text:"次のPythonプログラムの出力として正しいものを選びなさい。\nprint(3 + 4 * 2)", options:["11","14","10","24"], answer:0, exp:"<strong>演算子の優先順位</strong>：掛け算（×）が先。4*2=8、3+8=<strong>11</strong>。プログラミングでも数学と同じ優先順位。" },
+      { text:"次のプログラムの「変数」の説明として正しいものを選びなさい。\n「x = 5」", options:["x という名前の箱に 5 を入れる","x と 5 が等しいと比較する","x に 5 を足す","x から 5 を引く"], answer:0, exp:"プログラミングの「<strong>変数への代入</strong>」。= は数学の等号ではなく「右の値を左の変数に格納する」という意味。" },
+      { text:"次のグラフを読み取り、正しい記述を選びなさい。\n（棒グラフ：A市の人口　2020年=10万人、2025年=12万人、2030年予測=11万人）", options:["2025年が最も人口が多い","2030年は2020年より人口が少ない","人口は一貫して増加している","2020年から2025年で人口は減少した"], answer:0, exp:"棒グラフの読み取り：<strong>2025年の12万人が最大値</strong>。2030年は11万人で2025年より減少するが2020年の10万人より多い。" },
+      { text:"著作物を無断でコピーして販売した場合の問題を選びなさい。", options:["著作権侵害にあたり刑事・民事の責任が問われる","購入品であれば何部でもコピーして販売できる","個人使用であれば販売しても問題ない","教育目的であれば常に許可される"], answer:0, exp:"<strong>著作権侵害</strong>は刑事責任（10年以下の懲役または1000万円以下の罰金）と民事責任が同時に問われる。" },
+      { text:"「情報セキュリティ」の3要素として正しいものを選びなさい。", options:["機密性・完全性・可用性","速度・容量・費用","入力・処理・出力","ハード・ソフト・ネットワーク"], answer:0, exp:"情報セキュリティの3要素（CIA）：<strong>機密性（Confidentiality）・完全性（Integrity）・可用性（Availability）</strong>。" },
+      { text:"次のプログラムの for 文の説明として正しいものを選びなさい。\nfor i in range(5):", options:["i が 0 から 4 まで 5 回繰り返す","i が 1 から 5 まで繰り返す","5 回だけ while 文を実行する","5 という値を変数 i に代入する"], answer:0, exp:"Python の range(5) は <strong>0, 1, 2, 3, 4</strong> の5つの値。for文はリスト等の要素を順に処理する繰り返し構文。" },
+      { text:"「クッキー（Cookie）」の説明として正しいものを選びなさい。", options:["Webサイトがブラウザに保存する小さなデータ","コンピュータウイルスの一種","インターネット検索の履歴ファイル","HTML の画像タグ"], answer:0, exp:"<strong>Cookie</strong>はサイトがブラウザに保存する小さなテキストデータ。ログイン情報やショッピングカートの保持に使われる。" },
+      { text:"次の表計算ソフトの関数で「平均を求める」ものを選びなさい。", options:["AVERAGE","SUM","MAX","COUNT"], answer:0, exp:"<strong>AVERAGE</strong>は平均を求める関数。SUM=合計、MAX=最大値、MIN=最小値、COUNT=個数。Excelの基本関数。" },
+      { text:"AIや機械学習について正しいものを選びなさい。", options:["大量のデータからパターンを学習して予測・判断を行う技術","人間の命令を全て正確に実行するだけのプログラム","常に正確で偏りのない判断をする技術","人間と全く同じように考え感情を持つ技術"], answer:0, exp:"<strong>機械学習（Machine Learning）</strong>は大量のデータからパターンを自動的に学習する技術。ただし学習データの偏りがあると判断も偏る問題がある。" }
+    ]
+  },
+  history: {
+    basic: [
+      { text:"産業革命が最初に起きた国を選びなさい。", options:["イギリス","フランス","ドイツ","アメリカ"], answer:0, exp:"18世紀後半、<strong>イギリス</strong>で世界初の産業革命が起きた。蒸気機関の発明（ワット）が工業化を加速。" },
+      { text:"フランス革命（1789年）のスローガンとして正しいものを選びなさい。", options:["自由・平等・博愛","平和・民主・独立","自由・民権・独立","民主・共和・連帯"], answer:0, exp:"フランス革命の三原則：<strong>自由（Liberté）・平等（Égalité）・博愛（Fraternité）</strong>。近代民主主義の基礎。" },
+      { text:"第一次世界大戦（1914〜1918年）のきっかけとなった事件を選びなさい。", options:["サラエボ事件（オーストリア皇太子暗殺）","ボストン茶会事件","真珠湾攻撃","ベルリンの壁崩壊"], answer:0, exp:"1914年、<strong>サラエボ事件</strong>（オーストリア＝ハンガリー皇太子が暗殺）をきっかけに第一次世界大戦が勃発。" },
+      { text:"第二次世界大戦で日本が降伏した年を選びなさい。", options:["1945年","1944年","1943年","1946年"], answer:0, exp:"<strong>1945年</strong>（昭和20年）8月15日、日本が無条件降伏。ポツダム宣言受諾。広島・長崎への原爆投下が直前にあった。" },
+      { text:"国際連盟を提唱したアメリカ大統領を選びなさい。", options:["ウィルソン","ルーズベルト","リンカーン","ワシントン"], answer:0, exp:"<strong>ウィルソン大統領</strong>が「十四か条の平和原則」で国際連盟の設立を提唱。ただし米議会の反対でアメリカは不参加。" },
+      { text:"冷戦（Cold War）とは何か、正しい説明を選びなさい。", options:["米ソ両超大国の軍事・政治・経済的な対立状態","米ソが実際に軍事衝突した戦争","核兵器を使った戦争","経済的な貿易摩擦のこと"], answer:0, exp:"<strong>冷戦（1945〜1991年）</strong>：米（資本主義・自由主義）vs ソ連（共産主義・社会主義）の直接武力衝突を避けた対立。" },
+      { text:"アジアで最初に近代工業化（産業革命）に成功した国を選びなさい。", options:["日本","中国","インド","韓国"], answer:0, exp:"明治維新（1868年）後の富国強兵政策により、<strong>日本</strong>はアジアで最初に近代工業化を達成した国となった。" },
+      { text:"国連（国際連合）が創設された年を選びなさい。", options:["1945年","1919年","1950年","1960年"], answer:0, exp:"<strong>1945年</strong>、第二次世界大戦直後に国際連合（UN）が創設。現在の加盟国は190ヶ国以上。本部はニューヨーク。" },
+      { text:"マルクスが提唱したイデオロギーを選びなさい。", options:["共産主義（マルクス主義）","自由主義","国家主義","民族主義"], answer:0, exp:"<strong>マルクス（Karl Marx）</strong>は「資本論」などで<strong>共産主義</strong>を提唱。労働者が資本家に搾取されるという資本主義批判が基盤。" },
+      { text:"「歴史総合」で学ぶ時代の中心を選びなさい。", options:["近代（18〜20世紀）から現代まで","古代〜中世の歴史","日本の歴史のみ","近世（江戸時代）のみ"], answer:0, exp:"歴史総合は<strong>近代（18世紀〜）から現代</strong>の世界と日本の歴史を、グローバルな視点で学ぶ科目。2022年新設。" }
+    ],
+    exam: [
+      { text:"「帝国主義」の説明として正しいものを選びなさい。", options:["列強諸国が植民地獲得・経済圏拡大のため他地域を支配しようとした動き","各国が互いに平和的に経済交流を行った時代","民主主義が世界中に広まっていった運動","植民地が独立を勝ち取っていった歴史"], answer:0, exp:"<strong>帝国主義</strong>（19世紀末〜20世紀）：欧米列強が資源・市場を求めてアジア・アフリカを植民地化。第一次大戦の遠因。" },
+      { text:"ロシア革命（1917年）の結果として正しいものを選びなさい。", options:["世界初の社会主義国家（ソビエト連邦）が成立した","ロシアが民主共和国になった","ロシア皇帝が権力を維持した","ロシアが第一次世界大戦に参戦した"], answer:0, exp:"1917年、<strong>レーニン</strong>率いるボリシェヴィキが革命を指導。<strong>世界初の社会主義国家ソビエト連邦（ソ連）</strong>が1922年に成立。" },
+      { text:"ヴェルサイユ条約（1919年）でドイツに課された内容として正しいものを選びなさい。", options:["莫大な賠償金と領土の割譲・軍備制限","ドイツが新たな植民地を獲得した","ドイツが第一次大戦の勝戦国となった","ドイツへの経済援助が決まった"], answer:0, exp:"<strong>ヴェルサイユ条約</strong>によりドイツは莫大な賠償金・領土割譲・軍備制限を課された。この過酷な条件がナチズム台頭の一因に。" },
+      { text:"「大西洋憲章（1941年）」を発表した2人の指導者を選びなさい。", options:["ルーズベルト（米）とチャーチル（英）","ヒトラー（独）とムッソリーニ（伊）","スターリン（ソ）とルーズベルト（米）","チャーチル（英）とド・ゴール（仏）"], answer:0, exp:"<strong>ルーズベルト（アメリカ）とチャーチル（イギリス）</strong>が大西洋上の軍艦上で「領土不拡大・民族自決・軍備縮小」などの原則を宣言。" },
+      { text:"アフリカ・アジアの植民地が独立を達成した「脱植民地化」が最も活発だった時期を選びなさい。", options:["1950〜1960年代","1900〜1910年代","1930〜1940年代","1980〜1990年代"], answer:0, exp:"<strong>1950〜1960年代</strong>に「脱植民地化（独立の波）」が活発。特に1960年は「アフリカの年」と呼ばれ17ヶ国が独立。" },
+      { text:"「冷戦の終結」を象徴するできごととして正しいものを選びなさい。", options:["ベルリンの壁崩壊（1989年）とソ連解体（1991年）","朝鮮戦争の休戦協定（1953年）","ベトナム戦争の終結（1975年）","キューバ危機の回避（1962年）"], answer:0, exp:"<strong>1989年ベルリンの壁崩壊</strong>が冷戦終結の象徴。1991年にはソ連が解体し、米ソ対立が完全に終わった。" },
+      { text:"グローバル化の進展に関して正しいものを選びなさい。", options:["人・モノ・情報・資本が国境を越えて移動する相互依存が深まった","各国の文化・経済が完全に均質化された","国家間の格差が完全になくなった","すべての国に平等に恩恵がもたらされた"], answer:0, exp:"<strong>グローバル化</strong>は相互依存を深める一方、経済格差・文化摩擦・環境問題なども引き起こす。高認では功罪両面を理解することが重要。" },
+      { text:"「南北問題」の説明として正しいものを選びなさい。", options:["先進国（北）と発展途上国（南）の経済格差問題","南半球と北半球の気候の違い","南北アメリカ大陸の政治的対立","北極・南極の環境問題"], answer:0, exp:"<strong>南北問題</strong>：北半球に多い先進国と南半球に多い発展途上国の経済格差。貧困・食料・教育・医療の不平等が課題。" },
+      { text:"国際社会における「人権」の普及に貢献した文書として最初のものを選びなさい。", options:["世界人権宣言（1948年）","国連憲章（1945年）","ヴェルサイユ条約（1919年）","大西洋憲章（1941年）"], answer:0, exp:"<strong>世界人権宣言（1948年）</strong>：国連総会で採択。すべての人が生まれながらに持つ基本的人権を初めて国際的に明確にした。" },
+      { text:"現代の「SDGs（持続可能な開発目標）」が採択された年と機関を選びなさい。", options:["2015年・国連総会","2000年・世界銀行","2010年・G20","1992年・地球サミット"], answer:0, exp:"<strong>SDGs（Sustainable Development Goals）</strong>は2015年に国連総会で採択。17の目標と169のターゲットで2030年までの達成を目指す。" }
+    ]
+  }
+};
+
+// カウントダウン計算（令和8年度）
+const subjects=['english','math','japanese','info','history'];
+const NC={english:'en',math:'ma',japanese:'ja',info:'in',history:'hi'};
+
+let state={};
+subjects.forEach(s=>{state[s]={level:'basic',answered:{},answers:{}};});
+
+function togglePanel(s){
+  const body=document.getElementById('pb-body-'+s);
+  const arrow=document.getElementById('pa-'+s);
+  const lbl=document.getElementById('pol-'+s);
+  const isOpen=body.classList.contains('open');
+  if(isOpen){body.classList.remove('open');arrow.classList.remove('open');lbl.textContent='開く';}
+  else{body.classList.add('open');arrow.classList.add('open');lbl.textContent='閉じる';renderPanel(s);}
+}
+
+function switchLevel(s,level){
+  state[s].level=level;
+  document.getElementById('lt-'+s+'-basic').classList.toggle('active',level==='basic');
+  document.getElementById('lt-'+s+'-exam').classList.toggle('active',level==='exam');
+  document.getElementById('lr-'+s).classList.remove('show');
+  renderPanel(s);
+}
+
+function renderPanel(s){
+  const level=state[s].level;
+  const qs=QUESTIONS[s][level];
+  const st=state[s];
+  const nc=NC[s];
+  let html='';
+  qs.forEach((q,i)=>{
+    const key=level+'_'+i;
+    const isDone=st.answered[key];
+    const chosen=st.answers[key];
+    let fhtml='';
+    if(q.formula)fhtml='<div class="qf">'+q.formula+'</div>';
+    if(q.code)fhtml='<div class="qcode">'+q.code+'</div>';
+    const ohtml=q.options.map((opt,oi)=>{
+      let cls='opt';
+      if(isDone){cls+=' dis';if(oi===q.answer)cls+=' show-ok';if(oi===chosen&&chosen!==q.answer)cls+=' ng-ans';if(oi===chosen&&chosen===q.answer)cls+=' ok-ans';}
+      return `<button class="${cls}" onclick="selAns('${s}','${key}',${oi},${q.answer})">${opt}</button>`;
+    }).join('');
+    const icon=isDone?(chosen===q.answer?'✅':'❌'):'';
+    const bc=isDone?(chosen===q.answer?'qb ok':'qb ng'):'qb';
+    const expCls=isDone?" show":"";
+    html+=`<div class="${bc}" id="qb-${s}-${key}"><div class="qb-top"><div class="qn ${nc}">${i+1}</div><div class="qb-meta">第${i+1}問</div><div class="qb-ri">${icon}</div></div><div class="qt">${q.text.replace(/\n/g,"<br>")}</div>${fhtml}<div class="opts">${ohtml}</div><div class="exp${expCls}" id="exp-${s}-${key}">💡 ${q.exp}</div></div>`;
+  });
+  document.getElementById('qa-'+s).innerHTML=html;
+  checkDone(s);
+}
+
+function selAns(s,key,chosen,correct){
+  const st=state[s];
+  if(st.answered[key])return;
+  st.answered[key]=true;st.answers[key]=chosen;
+  const block=document.getElementById('qb-'+s+'-'+key);
+  const exp=document.getElementById('exp-'+s+'-'+key);
+  block.querySelectorAll('.opt').forEach((btn,oi)=>{
+    btn.classList.add('dis');
+    if(oi===correct)btn.classList.add('show-ok');
+    if(oi===chosen&&chosen!==correct)btn.classList.add('ng-ans');
+    if(oi===chosen&&chosen===correct)btn.classList.add('ok-ans');
+  });
+  exp.classList.add('show');
+  block.className='qb '+(chosen===correct?'ok':'ng');
+  block.querySelector('.qb-ri').textContent=chosen===correct?'✅':'❌';
+  updateProg(s);updateTotal();checkDone(s);
+}
+
+function checkDone(s){
+  const level=state[s].level;
+  const qs=QUESTIONS[s][level];
+  const allDone=qs.every((q,i)=>state[s].answered[level+'_'+i]);
+  if(allDone)showResult(s);
+}
+
+function showResult(s){
+  const level=state[s].level;
+  const qs=QUESTIONS[s][level];
+  let c=0;qs.forEach((q,i)=>{if(state[s].answers[level+'_'+i]===q.answer)c++;});
+  const pct=Math.round(c/qs.length*100);
+  let grade,msg;
+  if(pct>=90){grade='S';msg='満点クラス！完璧です 🎉 次のレベルに挑戦しよう。';}
+  else if(pct>=70){grade='A';msg='合格圏内です！苦手問題を確認して完璧にしよう 👍';}
+  else if(pct>=50){grade='B';msg='もう一歩！解説をよく読んで再チャレンジを 📖';}
+  else{grade='C';msg='基礎から復習しましょう。通信講座で一緒に学びましょう！';}
+  document.getElementById('lrg-'+s).textContent='ランク '+grade;
+  document.getElementById('lrg-'+s).className='lr-g '+grade;
+  document.getElementById('lrs-'+s).textContent=c;
+  document.getElementById('lrt-'+s).textContent='/ '+qs.length+'問';
+  document.getElementById('lrm-'+s).textContent=msg;
+  const lr=document.getElementById('lr-'+s);
+  lr.classList.add('show');
+  lr.scrollIntoView({behavior:'smooth',block:'center'});
+}
+
+function retryLevel(s){
+  const level=state[s].level;
+  QUESTIONS[s][level].forEach((q,i)=>{delete state[s].answered[level+'_'+i];delete state[s].answers[level+'_'+i];});
+  document.getElementById('lr-'+s).classList.remove('show');
+  updateProg(s);updateTotal();renderPanel(s);
+  document.getElementById('qa-'+s).scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+function goNextLevel(s){
+  const level=state[s].level;
+  document.getElementById('lr-'+s).classList.remove('show');
+  if(level==='basic'){switchLevel(s,'exam');document.getElementById('lt-'+s+'-exam').scrollIntoView({behavior:'smooth',block:'center'});}
+  else{
+    const idx=subjects.indexOf(s);
+    const next=subjects[idx+1];
+    if(next){
+      const nb=document.getElementById('pb-body-'+next);
+      if(!nb.classList.contains('open'))togglePanel(next);
+      document.getElementById('panel-'+next).scrollIntoView({behavior:'smooth',block:'start'});
+    }
+  }
+}
+
+function updateProg(s){
+  let done=0,c=0;
+  ['basic','exam'].forEach(lv=>{QUESTIONS[s][lv].forEach((q,i)=>{const k=lv+'_'+i;if(state[s].answered[k]){done++;if(state[s].answers[k]===q.answer)c++;}});});
+  document.getElementById('pp-'+s).textContent=done+' / 20問（正解 '+c+'）';
+  document.getElementById('pb-'+s).style.width=Math.round(done/20*100)+'%';
+}
+
+function updateTotal(){
+  let a=0,c=0,w=0;
+  subjects.forEach(s=>{['basic','exam'].forEach(lv=>{QUESTIONS[s][lv].forEach((q,i)=>{const k=lv+'_'+i;if(state[s].answered[k]){a++;if(state[s].answers[k]===q.answer)c++;else w++;}});});});
+  document.getElementById('ts-a').textContent=a;
+  document.getElementById('ts-c').textContent=c;
+  document.getElementById('ts-w').textContent=w;
+  const r=a>0?Math.round(c/a*100):null;
+  document.getElementById('ts-r').textContent=r!==null?r+'%':'—';
+  document.getElementById('ts-bar').style.width=(r||0)+'%';
+}
+</script>
+</body>
+</html>
